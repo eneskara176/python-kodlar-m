@@ -8,3 +8,4 @@ if x == True:
     print(f"{sayı} sayısı asaldır.")
 else: 
     print(f"{sayı} sayısı asal değildir.")
+print("deneme 1 2 ")
